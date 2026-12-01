@@ -1,11 +1,8 @@
 <!doctype html>
 <html lang="es">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>
-// en pantallas táctiles el navegador encoge la página entera, como un PDF; el zoom por CSS descoloca el texto en Safari
-if (matchMedia('(pointer: coarse)').matches) { document.querySelector('meta[name=viewport]').content = 'width=1472'; document.documentElement.classList.add('tactil') }
-</script>
 <title>Debate a cuatro 26N, un análisis de Santiago García</title>
 <meta name="description" content="Cómo debatieron Sánchez, Feijóo, Abascal y Colau el 26 de noviembre, medido sobre la transcripción. Los cuatro hablaron casi lo mismo: solo 1:25 separa a Colau, la que más (28:21), de Feijóo, el que menos (26:55).">
 <meta property="og:type" content="article">
@@ -16,6 +13,7 @@ if (matchMedia('(pointer: coarse)').matches) { document.querySelector('meta[name
 <meta property="og:image" content="https://santigper.github.io/debate-26n/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
 <meta property="og:image:alt" content="Cuatro atriles dibujados a píxel y el título «Debate a cuatro 26N», de Santiago García">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Debate a cuatro 26N, un análisis de Santiago García">
@@ -150,6 +148,11 @@ if (matchMedia('(pointer: coarse)').matches) { document.querySelector('meta[name
   .texto { columns: 2; column-gap: 56px; font-size: var(--t4); line-height: 1.55; align-self: center; padding: 0 72px; }
   .texto p { margin: 0 0 var(--s5); break-inside: avoid; }
 </style>
+<script>
+// en pantallas táctiles el navegador encoge la página entera, como un PDF; el zoom por CSS descoloca el texto en Safari
+if (matchMedia('(pointer: coarse)').matches) { document.querySelector('meta[name=viewport]').content = 'width=1472'; document.documentElement.classList.add('tactil') }
+</script>
+</head>
 <body>
 <p class="aviso">Mejor en pantalla ancha; también en <a href="informe-debate-26N.pdf">PDF</a>.</p>
 <script>
