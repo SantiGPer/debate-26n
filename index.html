@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Debate a cuatro 26N, un análisis de Santiago García</title>
+<meta name="description" content="Cómo debatieron Sánchez, Feijóo, Abascal y Colau el 26 de noviembre, medido sobre la transcripción. Los cuatro hablaron casi lo mismo: solo 1:25 separa a Colau, la que más (28:21), de Feijóo, el que menos (26:55).">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Debate a cuatro 26N, un análisis de Santiago García">
+<meta property="og:description" content="Cómo debatieron Sánchez, Feijóo, Abascal y Colau el 26 de noviembre, medido sobre la transcripción. Los cuatro hablaron casi lo mismo: solo 1:25 separa a Colau, la que más (28:21), de Feijóo, el que menos (26:55).">
+<meta property="og:url" content="https://santigper.github.io/debate-26n/">
+<meta property="og:image" content="https://santigper.github.io/debate-26n/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cuatro atriles dibujados a píxel y el título «Debate a cuatro 26N», de Santiago García">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Debate a cuatro 26N, un análisis de Santiago García">
+<meta name="twitter:description" content="Cómo debatieron Sánchez, Feijóo, Abascal y Colau el 26 de noviembre, medido sobre la transcripción. Los cuatro hablaron casi lo mismo: solo 1:25 separa a Colau, la que más (28:21), de Feijóo, el que menos (26:55).">
+<meta name="twitter:image" content="https://santigper.github.io/debate-26n/og.png">
+<link rel="canonical" href="https://santigper.github.io/debate-26n/">
+<style>
+  /* Diseño: editorial/diseno-informe.md (guía de estilo del autor). Ningún componente declara colores ni fuentes fuera de :root. */
+  @font-face { font-family: Archivo; font-weight: 400; src: url(fuentes/archivo-latin-400-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+2215; }
+  @font-face { font-family: Archivo; font-weight: 400; src: url(fuentes/archivo-latin-ext-400-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+1E00-1E9F,U+20A0-20AB,U+2113; }
+  @font-face { font-family: Archivo; font-weight: 800; src: url(fuentes/archivo-latin-800-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+2215; }
+  @font-face { font-family: Archivo; font-weight: 800; src: url(fuentes/archivo-latin-ext-800-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+1E00-1E9F,U+20A0-20AB,U+2113; }
+  @page { size: 1440px 810px; margin: 0; }
+  :root {
+    color-scheme: light;
+    --papel: #ffffff; --tinta: #000000; --lapiz: #575757; --raya: #bdbdbd;
+    --margen: #f2f2f2;     /* fondo de la columna de lectura; nada más. Lápiz encima: 6,3:1 */
+    --marcador: #f2c200;   /* acento: solo en el titular. Fondo detrás de la cifra del hallazgo y trazo de rotulador bajo la frase */
+    --trazo: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 20' preserveAspectRatio='none' fill='%23f2c200' fill-opacity='.6'%3E%3Cpath d='M4 5 120 2 262 4 397 1 394 12 250 14 98 12 6 15z'/%3E%3Cpath d='M11 8 200 6 391 7 398 17 212 19 60 17 2 19z'/%3E%3C/svg%3E");
+    /* semánticos: partidos. Colau, #f03c00 por decisión del autor (26-11); el rojo de Sánchez se oscurece desde el #FF0000 de la
+       serie para separarlo de ese naranja (con #FF0000, ΔE 4,2: no se distinguen); Feijóo y Abascal, los valores de la serie */
+    --Sánchez: #B00020; --Feijóo: #1E4B8F; --Abascal: #63BE21; --Colau: #F03C00; --Moderación: var(--lapiz);
+    /* escala secuencial: del segundo papel a la tinta */
+    --m1: #f3ebdc; --m2: #dcc7a1; --m3: #ab9472; --m4: #615341; --m5: #000000;
+    --fuente: Archivo, system-ui, sans-serif;
+    --t0: 64px; --t1: 30px; --t2: 22px; --t3: 17px; --t4: 14px;   /* t0, solo el título de la portada */
+    --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px;
+  }
+  * { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; background: var(--raya); color: var(--tinta); font: 400 var(--t3)/1.45 var(--fuente); font-variant-numeric: tabular-nums; }
+
+  /* página: columna de lectura a la izquierda (qué se cuenta y cómo se lee) y, a la derecha, titular y gráfico */
+  .pagina { width: 1440px; height: 810px; background: var(--papel); margin: var(--s4) auto; padding: 40px 48px var(--s5); display: grid;
+            grid-template: auto minmax(0, 1fr) auto / 264px minmax(0, 1fr); column-gap: 40px; page-break-after: always; overflow: hidden; }
+  @media print { body { background: none; } .pagina { margin: 0; } .pantalla, .aviso { display: none; } }
+  /* en pantallas estrechas la maqueta no se rehace: se avisa y se ofrece el PDF */
+  .aviso { display: none; margin: 0; padding: var(--s3) var(--s4); background: var(--papel); color: var(--lapiz); font-size: var(--t4); }
+  .aviso a, .pantalla a { color: var(--tinta); }
+  @media screen and (max-width: 900px) { .aviso { display: block; } }
+  /* en pantalla, cada página se escala entera al ancho de la ventana; impresa, a su tamaño */
+  @media screen { .pagina { zoom: var(--zoom, 1); } }
+  .pieza, .titular { display: flex; align-items: flex-end; min-height: 100px; padding-bottom: var(--s3); }
+  .pieza { font: 800 var(--t2)/1.2 var(--fuente); align-items: center; gap: var(--s3); padding-top: var(--s6); }
+  h1 { font: 800 var(--t1)/1.3 var(--fuente); margin: 0; }
+  /* subrayado de rotulador: un trazo por línea, del ancho de su texto */
+  h1 > span { background: var(--trazo) no-repeat 0 92% / 100% 48%; -webkit-box-decoration-break: clone; box-decoration-break: clone;
+              padding: 0 var(--s2); margin: 0 calc(-1 * var(--s2)); }
+  h1 mark { background: var(--marcador); color: var(--tinta); padding: 0 var(--s1); white-space: nowrap; }
+  .guia { background: var(--margen); padding: var(--s4) var(--s4) 0; margin-bottom: var(--s4); font-size: var(--t4); }
+  /* icono de la página: sello gris junto al nombre de la pieza, a su izquierda */
+  .icono { flex: none; width: 48px; height: 48px; padding: var(--s2); background: var(--margen); fill: var(--lapiz); shape-rendering: crispEdges; }
+  .guia .cuenta { font-size: var(--t3); margin-bottom: var(--s5); }
+  .guia p { margin: 0 0 var(--s4); }
+  .cuerpo { display: flex; flex-direction: column; justify-content: center; gap: var(--s6); min-height: 0; padding: var(--s4) 0; }
+  .pie { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: center; }
+  .firma { color: var(--tinta); } .firma b { padding-right: var(--s3); } .firma span { border-left: 1px solid var(--tinta); padding-left: var(--s3); }
+  .lapiz, .pie { font-size: var(--t4); color: var(--lapiz); }
+  .todo { border: 1px dashed var(--tinta); padding: 0 var(--s1); }
+  h2 { font: 800 var(--t3)/1.3 var(--fuente); margin: 0; }
+  .guia h2, .multiples h2 { font-size: var(--t4); }
+  p { margin: 0 0 var(--s3); } b { font-weight: 800; }
+  .color { width: 12px; height: 12px; display: inline-block; margin-right: var(--s2); background: var(--c); }
+  .fila { display: flex; gap: 48px; align-items: center; justify-content: space-between; }
+
+  /* barras: sin radio ni sombra; escala común en cada gráfico */
+  .barras { display: grid; grid-template-columns: max-content 1fr; gap: var(--s2) var(--s4); align-items: center; }
+  .etq { white-space: nowrap; }
+  .pista { display: flex; align-items: center; height: var(--h, 24px); }
+  .pista .b { height: 100%; background: var(--c); }
+  .pista .b.tenue { opacity: .4; }
+  .pista .v { margin-left: var(--s2); white-space: nowrap; font-weight: 800; }
+  .pista .v span { font-weight: 400; font-size: var(--t4); color: var(--lapiz); margin-left: var(--s2); }
+  .barras.alta { --h: 36px; row-gap: var(--s4); }
+  .barras.media { --h: 28px; row-gap: var(--s3); }
+  .multiples { display: grid; gap: var(--s5) var(--s6); align-items: end; }
+  /* bocadillos: la columna de cada candidato respira en vertical para ocupar el alto de la página */
+  .bocadillos h2 { font-size: var(--t3); } .bocadillos svg { display: block; margin: var(--s5) 0 var(--s4); }
+  .bocadillos .tras { margin: 0; padding: 14px 0; border-top: 1px solid var(--raya); }
+  .tras { display: flex; white-space: nowrap; align-items: baseline; margin: var(--s2) 0 0; font-size: var(--t4); } .tras b { margin-left: auto; padding: 0 var(--s2) 0 var(--s3); font-size: var(--t3); } .tras .lapiz { width: 24px; text-align: right; }
+  /* mosaico: una pieza por binomio, de área proporcional a las veces que se dice y con el color del candidato más intenso
+     cuantas más veces (del 14 al 70 % sobre papel, para que la tinta encima se lea siempre) */
+  .mosaico { position: relative; height: 212px; margin-top: var(--s2); } .mosaico .bajo { font-size: 11px; padding: 3px 6px; } .mosaico .bajo span { display: inline; } .mosaico .bajo b { font-size: var(--t4); }
+  .solo { margin: var(--s2) 0 0; font-size: var(--t4); white-space: nowrap; } .solo b { font-weight: 800; }
+  .mosaico div { position: absolute; background: color-mix(in srgb, var(--c) var(--k), var(--papel)); border: 1px solid var(--papel); padding: var(--s1) var(--s2); overflow: hidden; font-size: var(--t4); line-height: 1.15; hyphens: auto; overflow-wrap: anywhere; }
+  .mosaico b { font-size: var(--t3); } .mosaico span { display: block; }
+  /* anillos de la moderación: un aspa por cada corte */
+  .anillo { display: block; margin: var(--s4) auto var(--s5); }
+  .moderacion h2 { font-size: var(--t3); } .moderacion .tras { margin: 0; padding: 14px 0; border-top: 1px solid var(--raya); }
+  .moderacion + .cifras { margin-top: var(--s6); padding-top: var(--s5); border-top: 1px solid var(--tinta); }
+  .cifras { display: flex; gap: 48px; align-items: baseline; }
+  .cifras b { font-size: var(--t2); margin-right: var(--s2); }
+
+  /* tablas y matrices: retícula de tabla, raya de 1 px entre filas */
+  table { border-collapse: collapse; }
+  .matriz { border-collapse: separate; border-spacing: 2px; }
+  .matriz th { font-weight: 400; padding: var(--s1) var(--s2); white-space: nowrap; text-align: center; }
+  .matriz th:first-child { text-align: left; padding-left: 0; }
+  .matriz td { width: 88px; height: 64px; text-align: center; font: 800 var(--t2) var(--fuente); background: var(--f); color: var(--t); }
+  .matriz td.cero { background: var(--papel); border: 1px solid var(--tinta); color: var(--tinta); }
+  .matriz td.total { background: none; color: var(--tinta); }
+  .matriz td.total { width: 52px; } .matriz th { font-size: var(--t4); }
+  .tabla { width: 100%; }
+  .tabla th { font: 400 var(--t4) var(--fuente); color: var(--lapiz); text-align: left; padding: var(--s2) var(--s5) var(--s2) 0; border-bottom: 1px solid var(--tinta); }
+  .tabla td { padding: var(--s5) var(--s5) var(--s5) 0; border-bottom: 1px solid var(--raya); vertical-align: top; }
+  .tabla td.cifra { font: 800 var(--t2) var(--fuente); }
+  .tabla td:first-child, .tabla th, .tabla td.cifra { white-space: nowrap; }
+  /* portada: sin columna ni pie. Media página de lámina gris a sangre con el dibujo y media con el título subrayado y la firma */
+  .portada { padding: 0; grid-template: 1fr / 1fr 1fr; column-gap: 0; }
+  .lamina { background: var(--margen); display: flex; align-items: center; justify-content: center; }
+  .lamina svg { width: 620px; }
+  .titulo { display: flex; flex-direction: column; justify-content: center; text-align: right; padding: 0 80px 0 64px; }
+  .titulo h1 { font-size: var(--t0); margin: var(--s3) 0 var(--s6); }
+  .titulo p { margin: 0; } .titulo .autor { font-size: var(--t2); color: var(--lapiz); margin-bottom: var(--s2); }
+
+  svg text { font: 400 var(--t4) var(--fuente); fill: var(--lapiz); }
+  svg .t { fill: var(--tinta); }
+  svg .n { fill: var(--tinta); font-weight: 800; font-size: var(--t3); }
+  svg .halo { paint-order: stroke; stroke: var(--papel); stroke-width: 6px; }
+  .panel { --fondo: color-mix(in srgb, var(--margen) 45%, var(--papel)); background: var(--fondo); padding: var(--s4) var(--s5) var(--s3); margin-top: var(--s5); }
+  .panel h2 { padding-bottom: var(--s3); border-bottom: 1px solid var(--raya); } .panel svg { display: block; } .panel circle { stroke: var(--fondo); }
+  .renglon { height: 34px; display: flex; align-items: center; font: 400 var(--t4)/1.15 var(--fuente); }
+  .bloque { height: 100%; display: flex; align-items: flex-end; justify-content: center; font: 800 12px/1.2 var(--fuente); text-align: center; color: var(--tinta); }
+  svg .pico { fill: var(--tinta); paint-order: stroke; stroke: var(--papel); stroke-width: 5px; }
+  /* ficha: sin columna ni pie, como la portada. Lámina gris con el título y las cifras del método; al lado, el texto en dos columnas */
+  .ficha { grid-template-columns: 400px 1fr; }
+  .ficha .lamina { flex-direction: column; align-items: flex-start; padding: 0 48px; }
+  .ficha h1 { font-size: 48px; margin-bottom: var(--s6); }
+  .ficha .lamina .firma { margin-top: var(--s6); padding-top: var(--s4); border-top: 1px solid var(--tinta); font-size: var(--t4); } .firma a { color: inherit; }
+  .ficha .lamina p { margin: var(--s4) 0 0; } .ficha .lamina b { display: block; font-size: var(--t1); line-height: 1.15; }
+  .texto { columns: 2; column-gap: 56px; font-size: var(--t4); line-height: 1.55; align-self: center; padding: 0 72px; }
+  .texto p { margin: 0 0 var(--s5); break-inside: avoid; }
+</style>
+<body>
+<p class="aviso">Mejor en pantalla ancha; también en <a href="informe-debate-26N.pdf">PDF</a>.</p>
+<script>
+const ajusta = () => document.documentElement.style.setProperty('--zoom', Math.min(1, document.documentElement.clientWidth / 1472))
+addEventListener('resize', ajusta); ajusta()
+</script>
+<script src="datos.js"></script>
+<script>
+// Textos de cada página. `titular` lo escribe el autor la noche del debate: el hallazgo, en una frase; la cifra del hallazgo va
+// entre dobles corchetes y sale con el marcador detrás: 'Abascal interrumpió [[14 veces]] a Sánchez'. Lo que no esté escrito
+// queda como TODO visible. La columna izquierda lleva `cuenta` (qué se cuenta), `lee` (cómo se lee) y `ojo` (a tener en cuenta);
+// lo que dice la columna no se repite en el gráfico.
+const TEXTOS = {
+  reloj: { pieza: 'El reloj', titular: 'Los cuatro candidatos hablaron casi lo mismo: solo [[1:25]] separa a Colau, la que más (28:21), de Feijóo, el que menos (26:55)',
+    cuenta: 'Tiempo en que suena la voz de cada candidato, en todo el debate y en cada bloque.',
+    lee: 'Arriba, cada barra es el tiempo de palabra de un candidato en todo el debate, en minutos y segundos; el tramo tenue del final es el tiempo en que habla a la vez que otro. Abajo, una fila por bloque y un punto por candidato, con su color: cuanto más a la derecha, más tiempo habló en ese bloque. Si coinciden, los puntos se apilan. Llevan cifra el que más y el que menos.',
+    ojo: 'Cuenta la voz, con el hablante ya revisado. Hablar a la vez: intervalos de 1 s o más en que suenan dos voces; ese tiempo cuenta para los dos. No incluye pausas ni cortinillas.' },
+  turnos: { pieza: 'Exposición frente a réplica', titular: 'Feijóo fue quien más entró al cruce: [[58 réplicas]] de menos de 15 segundos, más del doble que Abascal',
+    cuenta: 'Número de turnos de cada candidato según lo que duran.',
+    lee: 'Cada raya es un turno, colocado según lo que duró: donde las rayas se amontonan hay muchos turnos de esa duración. La cifra es el número de turnos de cada tipo. Cada tipo tiene su propia escala de tiempo.',
+    ojo: 'Turno: palabras seguidas de un mismo hablante, hasta que habla otro. No se muestran los turnos de una o dos palabras (apostillas): la transcripción automática apenas los recoge.' },
+  linea: { pieza: 'El debate entero', titular: 'Corrupción y migración fueron los bloques más calientes: [[68 cambios]] de palabra en cada uno, frente a 46 en economía',
+    cuenta: 'Quién tiene la palabra en cada momento del debate.',
+    lee: 'Una fila por hablante y un segmento por turno: cuanto más ancho, más largo el turno. Donde los segmentos son finos y saltan de una fila a otra hay cruce. Los tramos de arriba, con su nombre, y las franjas de fondo marcan los bloques.',
+    ojo: 'Reloj del debate sin pausas.' },
+  red: { pieza: 'La red de turnos', titular: 'Sánchez y Feijóo tuvieron su cara a cara particular: se dieron [[77 veces]] la réplica. Colau entró sobre todo tras Feijóo; Abascal, tras Sánchez',
+    cuenta: 'Tras quién toma la palabra cada candidato.',
+    lee: 'Una cuadrícula por candidato. Sus 25 bocadillos son las intervenciones que inicia tras otro candidato: cada bocadillo vale un 4 %. Se colorean con el color de quien tenía la palabra justo antes. Un bocadillo a medias es una fracción. Debajo, el porcentaje y el número de veces.',
+    ojo: 'No se cuentan las intervenciones que siguen a la moderadora ni las apostillas de una o dos palabras.' },
+  interrupciones: { pieza: 'Interrupciones', titular: 'Feijóo fue el más ofensivo: interrumpió [[55 veces]], pero ni una sola a Abascal. Sánchez le siguió de cerca, con 46',
+    cuenta: 'Veces que cada candidato toma la palabra cuando el otro no había terminado.',
+    lee: 'A la izquierda, quien interrumpe; a la derecha, a quién. Cada banda une a dos candidatos y lleva el color de quien interrumpe: cuanto más ancha, más veces. El alto de cada bloque es el total de ese candidato: a la izquierda, las veces que interrumpe; a la derecha, las que le interrumpen. Si entre dos no hay banda, no hubo ninguna.',
+    ojo: DATOS.interrupciones.metodo === 'regla'
+      ? 'Solo las interrupciones con frase cortada o voz pisada: el anterior deja la frase sin cerrar o hay 1 s o más de habla simultánea a menos de 1 s del cambio. Es un mínimo: en la validación con el cara a cara del 19-N esta regla detectó 23 de las 34 interrupciones que oyó el autor, sin falsas alarmas.'
+      : 'Las de frase cortada o voz pisada se detectan con una regla automática; el resto de cambios de palabra entre candidatos se han escuchado manualmente, uno a uno.' },
+  simultanea: { pieza: 'Hablar a la vez', titular: 'Feijóo llevó el choque con Sánchez: [[2:02]] hablando a la vez. Con Abascal apenas se pisó: 15 segundos',
+    cuenta: 'Tiempo en que dos candidatos hablan a la vez, por parejas.',
+    lee: 'Cada lazo une a dos candidatos y va del color de uno al del otro: cuanto más grueso, más tiempo hablaron a la vez. Junto al lazo, ese tiempo en minutos y segundos y el número de veces. Cada círculo es más grande cuanto más tiempo habla ese candidato a la vez que otro.',
+    ojo: 'Solo cuentan los intervalos de 1 s o más en que suenan dos voces identificadas. Los solapes más cortos no se cuentan.' },
+  menciones: { pieza: 'Menciones y silencios', titular: 'Feijóo no pronunció [[ni una vez]] el nombre de Abascal ni el de Vox; Sánchez repartió: 55 menciones a Feijóo y 50 a Abascal',
+    cuenta: 'Veces que cada candidato nombra a cada rival, por su nombre y por su partido o gobierno.',
+    lee: 'Las dos tablas comparten las filas: quien nombra. Cuanto más oscura la celda, más menciones; cada tabla tiene su escala. Una celda en blanco con borde es un silencio: ninguna mención.',
+    ojo: 'Por su nombre: nombre o apellido. Por su partido o gobierno: siglas y nombre del partido (para Colau: Frente Amplio, Sumar, Más Madrid, Comuns y Compromís) y «el Gobierno». «Usted» no cuenta.' },
+  termometro: { pieza: 'El termómetro', titular: 'El debate tocó techo en el minuto [[105]]: la palabra cambió de manos 15 veces, una cada cuatro segundos',
+    cuenta: 'Cambios de palabra en cada minuto del debate.',
+    lee: 'Una barra por minuto: cuanto más alta, más veces cambió la palabra de manos. Los tramos de arriba, con su nombre, y las franjas de fondo marcan los bloques. Los tres minutos con más cambios van en negro, con su nota encima.',
+    ojo: 'Cambio de palabra: inicio de un turno, moderadora incluida. Reloj del debate sin pausas.' },
+  moderacion: { pieza: 'La moderación', titular: 'Abascal y Colau esperaron más su turno: [[una de cada tres veces]] hablaron con el paso de la moderadora; Sánchez y Feijóo, una de cada diez',
+    cuenta: 'A quién da paso la moderadora y quién entra sin que le den la palabra.',
+    lee: 'Le da paso: el candidato habla justo después de la moderadora. Entra sin paso: el candidato toma la palabra tras otro candidato. Cada anillo son todas las veces que un candidato toma la palabra: la parte intensa, las que le da paso la moderadora, con su porcentaje en el centro.',
+    ojo: 'Con paso: las veces que le da paso la moderadora sobre todas las veces que el candidato toma la palabra.' },
+  lexico: { pieza: 'Las palabras', titular: 'Cada uno en su terreno: «violencia machista», «violencia de género», «Gobierno progresista» e «inmigración masiva»',
+    cuenta: 'Los binomios que más distinguen a cada candidato de los otros.',
+    lee: 'Un rectángulo por candidato, repartido entre sus binomios: cuanto más grande y más intenso el color de la pieza, más veces lo dice. La cifra es el número de veces que lo dice en todo el debate, no un porcentaje. Debajo, las palabras que solo dice ese candidato, con sus veces.',
+    ojo: 'Binomio: dos palabras con carga política dichas seguidas, o unidas por «de», «del», «de la», «de los» o «de las». Hasta ocho por candidato, con un mínimo de 3 apariciones, elegidos por lo que más distingue a cada candidato de los demás (log-odds ponderado). «Solo él» o «Solo ella»: palabras con carga que dice al menos 4 veces y los demás ninguna.' },
+  final: { pieza: 'El minuto final', titular: 'Sánchez despachó su minuto final en [[48 segundos]] y al ritmo más alto: 203 palabras por minuto, frente a las 168 de Feijóo',
+    cuenta: 'El turno de cierre de cada candidato.',
+    ojo: 'El turno más largo de cada candidato en el bloque de cierre. Cómo cierra: las últimas frases antes de la despedida, hasta reunir al menos 30 palabras. Las palabras son literales, de la transcripción automática; la puntuación está repasada.' },
+}
+const PICOS = { 22: 'okupación y Ayuso', 81: 'casos de corrupción', 105: 'violencia de género' }   // tema de cada pico del termómetro, por minuto: { 34: 'vivienda turística' }
+const ORDEN = ['Colau', 'Sánchez', 'Feijóo', 'Abascal']   // orden fijo en todos los gráficos (decisión del 27-11)
+const ATRILES = ['Abascal', 'Sánchez', 'Feijóo', 'Colau']   // los atriles de la portada, como estaban en el plató, de izquierda a derecha
+const TITULO = DEBATE === '26-11' ? 'Análisis del debate a cuatro del 26-N' : `Maqueta con datos provisionales del ${DEBATE}`
+
+const total = t => t.filter(r => r.bloque === 'Total')
+const C = ORDEN.filter(c => total(DATOS.reloj).some(r => r.hablante === c))
+const BLOQUES = [...new Set(DATOS.reloj.map(r => r.bloque))].filter(b => b !== 'Total')
+const num = (x, d = 0) => x.toLocaleString('es-ES', { minimumFractionDigits: d, maximumFractionDigits: d, useGrouping: 'always' })
+const mmss = s => `${Math.floor(Math.round(s) / 60)}:${String(Math.round(s) % 60).padStart(2, '0')}`   // redondea antes de partir: 59,6 s es 1:00, no 0:60
+const busca = (t, cond) => t.find(r => Object.entries(cond).every(([k, v]) => r[k] === v)) ?? {}
+const suma = xs => xs.reduce((a, b) => a + b, 0)
+const nombre = c => `<span class="color" style="--c:var(--${c})"></span>${c}`
+const TODO = '<span class="todo">TODO</span>'
+const titular = t => t === 'TODO' ? TODO : t.replace(/\[\[(.+?)\]\]/g, '<mark>$1</mark>')
+const techo = x => Math.max(10, Math.ceil(x / 10) * 10)   // escala: el mayor valor redondeado a la decena superior
+const CLAVES = Object.keys(TEXTOS)
+// pie: número de página (y el aviso de maqueta mientras los datos no sean los del 26) y la firma
+const pie = n => `<div class="pie"><span>${n}${DEBATE === '26-11' ? '' : `. ${TITULO}`}</span><span class="firma"><b>Santiago García</b><span>Analista político</span></span></div>`
+const W = 1040   // ancho del área del gráfico
+// nombre del bloque sobre su tramo, en las series temporales; los tramos estrechos (apertura y cierre) van sin nombre
+// Bloques del debate en un gráfico con el tiempo en horizontal: arriba, un tramo por bloque con su nombre centrado encima;
+// debajo, franjas de fondo alternas desde `techo` hasta `base`. bs: [{ nombre, x0, x1 }]
+const bloques = (bs, techo, base) => bs.map((b, k) => { const w = Math.max(b.x1 - b.x0 - 8, 64)
+  return `${k % 2 ? '' : `<rect x="${b.x0}" y="${techo}" width="${b.x1 - b.x0}" height="${base - techo}" fill="var(--margen)" opacity=".6"/>`}
+    <line x1="${b.x0 + 2}" x2="${b.x1 - 2}" y1="${techo - 10}" y2="${techo - 10}" stroke="var(--tinta)" stroke-width="2"/>
+    <foreignObject x="${(b.x0 + b.x1 - w) / 2}" y="0" width="${w}" height="${techo - 18}"><div class="bloque">${b.nombre}</div></foreignObject>` }).join('')
+
+// Iconos propios, uno por página y ligado a lo que cuenta: rejilla de 16 × 16, una fila por grupo, X = casilla en tinta
+const ICONOS = {
+  reloj: '.......XX....... ....XXXXXXXX.... ...XX......XX... ..X....X.....X.. .XX....X.....XX. .X.....X......X. .X.....X......X. XX.....X......XX XX.....XXXXX..XX .X............X. .X............X. .XX..........XX. ..X..........X.. ...XX......XX... ....XXXXXXXX.... .......XX.......',
+  turnos: '................ .XXXXXXXXXXXXXX. .XXXXXXXXXXXXXX. ................ ................ .XXXXX.......... .XXXXX.......... ................ ................ .XXXXXXXXXX..... .XXXXXXXXXX..... ................ ................ .XXX............ .XXX............ ................',
+  linea: '................ ................ .XXXXX...XXX.... .XXXXX...XXX.... ................ ................ ................ .....XXXX....XX. .....XXXX....XX. ................ ................ ................ .XX....XXXXXX... .XX....XXXXXX... ................ ................',
+  red: '................ ................ ...........X.... ............X... .XXXXXXXXXXXXX.. ............X... ...........X.... ................ ................ ....X........... ...X............ ..XXXXXXXXXXXXX. ...X............ ....X........... ................ ................',
+  interrupciones: '................ .XXXXXXXXXXXXXX. .X............X. .X...X....X...X. .X....X..X....X. .X.....XX.....X. .X.....XX.....X. .X....X..X....X. .X...X....X...X. .X............X. .XXXXXXXXXXXXXX. ...XXX.......... ...XX........... ...X............ ................ ................',
+  simultanea: '................ .XXXXXXXXXX..... .X........X..... .X........X..... .X........X..... .X........X..... .X...XXXXXXXXXX. .X...XXXXXX...X. .X...XXXXXX...X. .XXXXXXXXXX...X. .....X........X. .....X........X. .....X........X. .....X........X. .....XXXXXXXXXX. ................',
+  menciones: '................ ................ ................ ....XXX....XXX.. ...XX.....XX.... ..XX.....XX..... ..XX.....XX..... ..XX.....XX..... ..XXXXX..XXXXX.. ..XXXXX..XXXXX.. ..XXXXX..XXXXX.. ..XXXXX..XXXXX.. ..XXXXX..XXXXX.. ................ ................ ................',
+  termometro: '................ ......XXXX...... ......X..X.XX... ......X..X...... ......X..X.X.... ......XXXX...... ......XXXX.XX... ......XXXX...... ......XXXX.X.... ......XXXX...... .....XXXXXX..... .....XXXXXX..... .....XXXXXX..... .....XXXXXX..... ......XXXX...... ................',
+  moderacion: '................ .......XX....... ......XXXX...... ......XXXX...... ......XXXX...... ......XXXX...... ....X.XXXX.X.... ....X.XXXX.X.... ....X.XXXX.X.... ....X......X.... .....X....X..... ......XXXX...... .......XX....... .......XX....... .....XXXXXX..... ................',
+  lexico: '................ ......XXXX...... ......XXXX...... ......XXXX...... .....XX..XX..... .....XX..XX..... ....XX....XX.... ....XX....XX.... ....XX....XX.... ...XXXXXXXXXX... ...XXXXXXXXXX... ..XX........XX.. ..XX........XX.. .XX..........XX. .XX..........XX. ................',
+  final: '................ ..XXXXXXXXXXXX.. ...X........X... ....X......X.... .....XXXXXX..... .....X.XX.X..... ......XXXX...... .......XX....... .......XX....... ......X..X...... .....X.XX.X..... .....XXXXXX..... ....XXXXXXXX.... ...XXXXXXXXXX... ..XXXXXXXXXXXX.. ................',
+  ficha: '................ ....XXXXX....... ...XX...XX...... ..X.......X..... .XX.......XX.... .X.........X.... .X.........X.... .X.........X.... .XX.......XX.... ..X.......X..... ...XX...XXXX.... ....XXXXX..XX... ............XX.. .............XX. ................ ................',
+}
+const icono = k => `<svg class="icono" viewBox="0 0 16 16"><path d="${ICONOS[k].split(' ').flatMap((f, y) => [...f].map((c, x) => c === 'X' ? `M${x} ${y}h1v1h-1z` : '')).join('')}"/></svg>`
+
+function pagina(clave, cuerpo) {
+  const t = TEXTOS[clave]
+  document.body.insertAdjacentHTML('beforeend', `<section class="pagina"><div class="pieza">${icono(clave)}${t.pieza}</div>
+    <div class="titular"><h1><span>${titular(t.titular)}</span></h1></div>
+    <div class="guia"><p class="cuenta">${t.cuenta}</p>${t.lee ? `<h2>Cómo se lee</h2><p>${t.lee}</p>` : ''}<h2>A tener en cuenta</h2><p class="lapiz">${t.ojo}</p></div>
+    <div class="cuerpo">${cuerpo}</div>
+    ${pie(CLAVES.indexOf(clave) + 2)}</section>`)
+}
+
+// Barras horizontales: filas [{etq, c, segs: [{v, tenue}], valor, nota}] sobre una escala común `max`
+function barras(filas, max, clase = '') {
+  return `<div class="barras ${clase}">${filas.map(f => `${f.etq ? `<div class="etq">${f.etq}</div>` : ''}<div class="pista" style="--c:${f.c ?? 'var(--tinta)'}">
+    ${f.segs.filter(s => s.v > 0).map(s => `<div class="b ${s.tenue ? 'tenue' : ''}" style="width:${s.v / max * 72}%"></div>`).join('')}
+    <span class="v">${f.valor}${f.nota ? `<span>${f.nota}</span>` : ''}</span></div>`).join('')}</div>`
+}
+// Matriz dirigida: las filas actúan sobre las columnas. valor(f, c) -> número; sub(f, c) -> texto pequeño opcional
+function matriz(valor, { filas, columnas, clase = '' }) {   // sin `filas`, la tabla no repite los nombres de fila: los comparte con la de su izquierda
+  const otros = c => C.filter(o => o !== c)
+  const max = Math.max(1, ...C.flatMap(f => otros(f).map(c => valor(f, c))))
+  const celda = (f, c) => {
+    if (f === c) return '<td></td>'
+    const v = valor(f, c), k = Math.ceil(v / max * 5)
+    return v === 0 ? '<td class="cero">0</td>' : `<td style="--f:var(--m${k});--t:var(--${k > 3 ? 'papel' : 'tinta'})">${num(v)}</td>`
+  }
+  const th = t => filas ? `<th${t === filas || t === 'Total' ? ' class="lapiz"' : ''}>${t}</th>` : ''
+  const tot = xs => `<td class="total">${num(suma(xs))}</td>`
+  return `<table class="matriz ${clase}"><tr>${th('')}<th class="lapiz" colspan="${C.length}">${columnas}</th></tr>
+    <tr>${th(filas)}${C.map(c => `<th>${nombre(c)}</th>`).join('')}<th class="lapiz">Total</th></tr>
+    ${C.map(f => `<tr>${th(nombre(f))}${C.map(c => celda(f, c)).join('')}${tot(otros(f).map(c => valor(f, c)))}</tr>`).join('')}
+    <tr>${th('Total')}${C.map(c => tot(otros(c).map(f => valor(f, c)))).join('')}</tr></table>`
+}
+
+// Flujo entre candidatos: a la izquierda, quien hace; a la derecha, quien recibe. El alto de cada bloque es su total y cada
+// banda, del color de quien hace, es un par; lleva su cifra si cabe. valor(f, c) -> número
+function flujo(valor, titIzq, titDer) {
+  const otros = c => C.filter(o => o !== c), hace = f => suma(otros(f).map(c => valor(f, c))), recibe = c => suma(otros(c).map(f => valor(f, c)))
+  const H = 540, hueco = 24, k = (H - 60 - hueco * (C.length - 1)) / Math.max(1, suma(C.map(hace))), xi = 210, xd = 810, m = (xi + xd + 20) / 2
+  const pila = f => C.reduce((p, c, i) => ({ ...p, [c]: { y: i ? p[C[i - 1]].y + f(C[i - 1]) * k + hueco : 48, d: 0 } }), {})
+  const izq = pila(hace), der = pila(recibe)
+  const bandas = C.flatMap(f => otros(f).map(c => {
+    const v = valor(f, c), h = v * k, y1 = izq[f].y + izq[f].d, y2 = der[c].y + der[c].d
+    izq[f].d += h; der[c].d += h
+    return v ? `<path d="M${xi + 20} ${y1} C${m} ${y1} ${m} ${y2} ${xd} ${y2} V${y2 + h} C${m} ${y2 + h} ${m} ${y1 + h} ${xi + 20} ${y1 + h}Z" fill="var(--${f})" opacity=".55"/>
+      ${h >= 16 ? `<text class="t" x="${xi + 30}" y="${y1 + h / 2 + 5}">${num(v)}</text>` : ''}` : ''
+  }))
+  const bloques = (p, f, x, ancla, dx) => C.map(c => `<rect x="${x}" y="${p[c].y}" width="20" height="${Math.max(1, f(c) * k)}" fill="var(--${c})"/>
+    <text class="n" x="${x + dx}" y="${p[c].y + f(c) * k / 2 - 2}" text-anchor="${ancla}">${c}</text>
+    <text class="n" x="${x + dx}" y="${p[c].y + f(c) * k / 2 + 20}" text-anchor="${ancla}" style="font-size:var(--t2)">${num(f(c))}</text>`).join('')
+  return `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}"><text x="${xi + 20}" y="24" text-anchor="end">${titIzq}</text><text x="${xd}" y="24">${titDer}</text>
+    ${bandas.join('')}${bloques(izq, hace, xi, 'end', -14)}${bloques(der, recibe, xd, 'start', 34)}</svg>`
+}
+
+// Bocadillos: una cuadrícula de 5 × 5 por candidato; los 25 bocadillos son sus intervenciones tras otro candidato (cada uno,
+// un 4 %) y se colorean según quién tenía la palabra justo antes, en el orden fijo. Un bocadillo puede ir a medias.
+// valor(f, c) -> veces que f toma la palabra tras c
+function bocadillos(valor) {
+  const forma = 'M5 3h14a4 4 0 0 1 4 4v7a4 4 0 0 1-4 4h-7l-5 4v-4H5a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4z', paso = 47
+  return `<div class="multiples bocadillos" style="grid-template-columns:repeat(${C.length},1fr);align-items:start">${C.map(f => {
+    const antes = C.filter(c => c !== f), total = Math.max(1, suma(antes.map(c => valor(f, c))))
+    const tramos = antes.map((c, k) => ({ c, v: valor(f, c), desde: suma(antes.slice(0, k).map(o => valor(f, o))) / total * 25 })).map(t => ({ ...t, hasta: t.desde + t.v / total * 25 }))
+    return `<div><h2>${nombre(f)}</h2><p class="lapiz">${num(total)} intervenciones tras otro candidato</p>
+      <svg viewBox="0 0 ${paso * 5 - 4} ${paso * 5 - 4}" width="${paso * 5 - 4}"><clipPath id="bocadillo"><path d="${forma}" transform="scale(${(paso - 4) / 24})"/></clipPath>
+      ${Array.from({ length: 25 }, (_, i) => `<g transform="translate(${i % 5 * paso} ${Math.floor(i / 5) * paso})" clip-path="url(#bocadillo)">
+        ${tramos.filter(t => t.hasta > i && t.desde < i + 1).map(t => `<rect x="${(Math.max(t.desde, i) - i) * (paso - 4)}" width="${(Math.min(t.hasta, i + 1) - Math.max(t.desde, i)) * (paso - 4)}" height="${paso}" fill="var(--${t.c})"/>`).join('')}</g>`).join('')}</svg>
+      ${tramos.map(t => `<p class="tras"><span class="color" style="--c:var(--${t.c})"></span>tras ${t.c}<b>${num(t.v / total * 100)} %</b><span class="lapiz">${num(t.v)}</span></p>`).join('')}</div>` }).join('')}</div>`
+}
+
+// Mosaico: reparte un rectángulo entre piezas de área proporcional a su valor (treemap «squarified»); devuelve [{...pieza, x, y, w, h}]
+function mosaico(piezas, ancho, alto) {
+  const escala = ancho * alto / suma(piezas.map(p => p.v)), peor = (fila, lado) => { const t = suma(fila); return Math.max(...fila.map(a => Math.max(lado * lado * a / t / t, t * t / lado / lado / a))) }
+  let x = 0, y = 0, w = ancho, h = alto, fila = [], fuera = []
+  const coloca = () => {
+    const t = suma(fila.map(p => p.a)), grosor = t / Math.min(w, h); let d = 0
+    fila.forEach(p => { const l = p.a / grosor; fuera.push(w >= h ? { ...p, x, y: y + d, w: grosor, h: l } : { ...p, x: x + d, y, w: l, h: grosor }); d += l })
+    if (w >= h) { x += grosor; w -= grosor } else { y += grosor; h -= grosor }
+    fila = []
+  }
+  piezas.map(p => ({ ...p, a: p.v * escala })).sort((p, q) => q.a - p.a).forEach(p => {
+    if (fila.length && peor([...fila.map(q => q.a), p.a], Math.min(w, h)) > peor(fila.map(q => q.a), Math.min(w, h))) coloca()
+    fila.push(p)
+  })
+  coloca()
+  return fuera
+}
+
+// --- Portada: a la izquierda, cuatro atriles dibujados a píxel; a la derecha, el título y la firma -----------------------
+{
+  // un atril en una rejilla de casillas: tablero, cuerpo con la placa en el color del candidato, pie y micrófono corto
+  // inclinado hacia el centro (d = 1 o -1)
+  const atril = (x, d, placa) => [[0, 13, 18, 2, 'tinta'], [1, 15, 16, 1, 'lapiz'], [2, 16, 14, 2, 'tinta'], [3, 18, 12, 16, 'tinta'], [5, 20, 8, 7, placa],
+    [2, 34, 14, 2, 'tinta'], [0, 36, 18, 2, 'tinta'], [d > 0 ? 9 : 8, 10, 1, 3, 'tinta'], [d > 0 ? 9 : 6, 9, 3, 1, 'tinta'], [d > 0 ? 11 : 5, 6, 2, 3, 'lapiz']]
+    .map(([dx, y, w, h, c]) => `<rect x="${x + dx}" y="${y}" width="${w}" height="${h}" fill="var(--${c})"/>`).join('')
+  document.body.insertAdjacentHTML('beforeend', `<section class="pagina portada">
+    <div class="lamina"><svg viewBox="0 5 86 34" shape-rendering="crispEdges">${ATRILES.map((c, i) => atril(1 + i * 22, i < 2 ? 1 : -1, c)).join('')}</svg></div>
+    <div class="titulo"><p>Elecciones generales del 29-N</p><h1><span>Debate a cuatro<br>26N</span></h1>
+      <p class="autor">Un análisis de Santiago García</p><p class="lapiz">${DEBATE === '26-11' ? '27 de noviembre de 2026' : TITULO}</p>
+      <p class="lapiz pantalla" style="margin-top:var(--s5)"><a href="informe-debate-26N.pdf">Informe en PDF</a></p></div></section>`)
+}
+
+// --- El reloj ----------------------------------------------------------------------------------------------------------
+{
+  const r = (b, c) => busca(DATOS.reloj, { bloque: b, hablante: c })
+  const fila = (b, c) => ({ etq: nombre(c), c: `var(--${c})`, segs: [{ v: r(b, c).a_solas ?? 0 }, { v: r(b, c).simultaneo ?? 0, tenue: true }],
+    valor: mmss(r(b, c).segundos ?? 0), nota: `${mmss(r(b, c).simultaneo ?? 0)} a la vez que otro, ${num(r(b, c).palabras ?? 0)} palabras` })
+  const max = bs => techo(Math.max(...bs.flatMap(b => C.map(c => (r(b, c).segundos ?? 0) / 60)))) * 60
+  // por bloque: una fila por bloque y un punto por candidato sobre un eje de tiempo común
+  const m = 300, tope = max(BLOQUES), paso = tope > 720 ? 300 : 120, H = BLOQUES.length * 34 + 28, x = s => m + s / tope * (W - m - 64)
+  const filaBloque = (b, k) => {
+    const y = k * 34 + 17, vs = C.map(c => r(b, c).segundos ?? 0), lo = Math.min(...vs), hi = Math.max(...vs)
+    return `<foreignObject x="0" y="${y - 17}" width="${m - 56}" height="34"><div class="renglon">${b}</div></foreignObject>
+      <line x1="${x(lo)}" x2="${x(hi)}" y1="${y}" y2="${y}" stroke="var(--tinta)"/>
+      ${C.map((c, i) => { const juntos = C.map((_, j) => j).filter(j => Math.abs(x(vs[j]) - x(vs[i])) < 12)   // los que coinciden se apilan en vertical, en el orden fijo
+        return `<circle cx="${x(vs[i])}" cy="${y + (juntos.indexOf(i) - (juntos.length - 1) / 2) * 8}" r="5.5" fill="var(--${c})" stroke="var(--papel)" stroke-width="2"/>` }).join('')}
+      <text class="n" x="${x(hi) + 14}" y="${y + 6}">${mmss(hi)}</text>${hi > lo ? `<text class="t" x="${x(lo) - 14}" y="${y + 5}" text-anchor="end">${mmss(lo)}</text>` : ''}`
+  }
+  pagina('reloj', `<div><h2 style="margin-bottom:var(--s3)">Todo el debate</h2>${barras(C.map(c => fila('Total', c)), max(['Total']), 'media')}</div>
+    <div class="panel"><h2>Por bloque</h2><svg viewBox="0 0 ${W} ${H}" width="${W - 48}" style="margin-top:var(--s3)">
+    ${Array.from({ length: Math.floor(tope / paso) + 1 }, (_, k) => `<line x1="${x(k * paso)}" x2="${x(k * paso)}" y1="0" y2="${H - 24}" stroke="var(--papel)" stroke-width="2"/>
+      <text x="${x(k * paso)}" y="${H - 6}" text-anchor="middle">${k * paso / 60} min</text>`).join('')}
+    ${BLOQUES.map(filaBloque).join('')}</svg></div>`)
+}
+
+// --- Exposición frente a réplica ---------------------------------------------------------------------------------------
+{
+  const n = (c, t) => busca(DATOS.turnos.tramos, { bloque: 'Total', hablante: c, tramo: t }).turnos ?? 0
+  const T = DATOS.linea.turnos.filter(t => C.includes(t.hablante)).map(t => ({ ...t, s: t.fin - t.inicio }))
+  const fin = Math.max(120, Math.ceil(Math.max(...T.map(t => t.s)) / 30) * 30)
+  const seg = v => `${v} s`, min = v => v % 60 ? mmss(v) : `${v / 60} min`
+  // tres paneles, cada uno con su escala de tiempo: [tramo, título, definición, desde, hasta, marcas, formato]
+  const paneles = [['réplica', 'Réplicas', 'Menos de 15 s', 0, 15, [0, 5, 10, 15], seg], ['intermedio', 'Intermedios', 'De 15 a 60 s', 15, 60, [15, 30, 45, 60], seg],
+    ['exposición', 'Exposiciones', 'Más de 60 s', 60, fin, Array.from({ length: (fin - 60) / 30 + 1 }, (_, k) => 60 + k * 30), min]]
+  const x0 = 136, hueco = 48, ancho = (W - x0 - 2 * hueco) / 3, alto = Math.min(128, 440 / C.length), y = k => 104 + k * alto, H = y(C.length - 1) + 84
+  pagina('turnos', `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">
+    ${C.map((c, k) => `<rect x="0" y="${y(k) - 6}" width="12" height="12" fill="var(--${c})"/><text class="t" x="20" y="${y(k) + 6}" style="font-size:var(--t3)">${c}</text>`).join('')}
+    ${paneles.map(([tramo, tit, def, a, b, marcas, fmt], j) => {
+      const px = x0 + j * (ancho + hueco), x = v => px + 48 + (v - a) / (b - a) * (ancho - 72)
+      return `<text class="n" x="${px + (ancho - 24) / 2}" y="20" text-anchor="middle">${tit}</text><text x="${px + (ancho - 24) / 2}" y="42" text-anchor="middle">${def}</text>
+        ${marcas.map(v => `<text x="${x(v)}" y="${H - 6}" text-anchor="middle">${fmt(v)}</text>`).join('')}
+        ${C.map((c, k) => `<text class="n" x="${px}" y="${y(k) + 6}">${num(n(c, tramo))}</text><line x1="${x(a)}" x2="${x(b)}" y1="${y(k) + 32}" y2="${y(k) + 32}" stroke="var(--raya)"/>
+          ${T.filter(t => t.hablante === c && t.tramo === tramo).map(t => `<rect x="${x(t.s) - 1}" y="${y(k) - 32}" width="2" height="64" fill="var(--${c})" opacity=".55"/>`).join('')}`).join('')}`
+    }).join('')}</svg>`)
+}
+
+// --- Línea de tiempo ---------------------------------------------------------------------------------------------------
+{
+  const carriles = ['Moderación', ...C], H = 536, m = 104, alto = 56, fin = Math.max(...DATOS.linea.bloques.map(b => b.fin))
+  const x = s => m + s / fin * (W - m), y = k => 90 + k * 86, base = y(carriles.length - 1) + alto + 12
+  pagina('linea', `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" style="overflow:visible">
+    ${bloques(DATOS.linea.bloques.map(b => ({ nombre: b.bloque, x0: x(b.inicio), x1: x(b.fin) })), 78, base)}
+    ${carriles.map((c, k) => `<text class="t" x="0" y="${y(k) + alto / 2 + 5}">${c === 'Moderación' ? 'Moderadora' : c}</text>` + DATOS.linea.turnos.filter(t => t.hablante === c).map(t =>
+      `<rect x="${x(t.inicio)}" y="${y(k)}" width="${Math.max(0.6, x(t.fin) - x(t.inicio))}" height="${alto}" fill="var(--${c})"/>`).join('')).join('')}
+    ${Array.from({ length: Math.floor(fin / 600) + 1 }, (_, k) => `<text x="${x(k * 600)}" y="${base + 20}" text-anchor="middle">${k * 10} min</text>`).join('')}</svg>`)
+}
+
+// --- Red de turnos -----------------------------------------------------------------------------------------------------
+pagina('red', bocadillos((f, c) => busca(DATOS.red, { bloque: 'Total', hablante: f, anterior: c }).turnos ?? 0))
+
+// --- Interrupciones ----------------------------------------------------------------------------------------------------
+pagina('interrupciones', flujo((f, c) => busca(DATOS.interrupciones.matriz, { bloque: 'Total', hablante: f, anterior: c }).interrupciones ?? 0, 'Quien interrumpe', 'A quién interrumpe'))
+
+// --- Habla simultánea --------------------------------------------------------------------------------------------------
+{
+  const pares = total(DATOS.simultanea)
+  const todos = C.flatMap((a, i) => C.slice(i + 1).map(b => ({ segundos: 0, veces: 0, ...pares.find(r => (r.a === a && r.b === b) || (r.a === b && r.b === a)), a, b })))
+    .sort((p, q) => q.segundos - p.segundos)
+  // un círculo por candidato, en cometa, y un lazo curvo por pareja: más grueso cuanto más tiempo hablan a la vez, con un
+  // degradado que va del color de uno al del otro (aquí el degradado codifica: son las dos voces a la vez)
+  const H = 560, max = Math.max(1, todos[0].segundos), angulos = C.length === 4 ? [-170, -58, 14, 118] : C.map((_, i) => -150 + i * 360 / C.length)
+  const suyo = c => suma(todos.filter(r => r.a === c || r.b === c).map(r => r.segundos)), tope = Math.max(1, ...C.map(suyo))
+  const P = Object.fromEntries(C.map((c, i) => [c, { x: W / 2 + 370 * Math.cos(angulos[i] * Math.PI / 180), y: H / 2 + 195 * Math.sin(angulos[i] * Math.PI / 180), r: 16 + suyo(c) / tope * 22 }]))
+  const lazo = (r, k) => {
+    if (!r.segundos) return { linea: '', nota: '' }
+    const a = P[r.a], b = P[r.b], L = Math.hypot(b.x - a.x, b.y - a.y), g = 4 + r.segundos / max * 30, mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2
+    // la curva se abomba hacia fuera del centro; la nota va por ese mismo lado
+    let nx = -(b.y - a.y) / L, ny = (b.x - a.x) / L
+    if (nx * (mx - W / 2) + ny * (my - H / 2) < 0) { nx = -nx; ny = -ny }
+    const cx = mx + nx * L * .14, cy = my + ny * L * .14, t = Math.abs(C.indexOf(r.a) - C.indexOf(r.b)) === 2 ? .3 : .5
+    const tx = (1 - t) ** 2 * a.x + 2 * t * (1 - t) * cx + t * t * b.x + nx * (g / 2 + 30 + Math.abs(nx) * 26), ty = (1 - t) ** 2 * a.y + 2 * t * (1 - t) * cy + t * t * b.y + ny * (g / 2 + 30)
+    return { linea: `<linearGradient id="lazo${k}" gradientUnits="userSpaceOnUse" x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}"><stop offset=".15" style="stop-color:var(--${r.a})"/><stop offset=".85" style="stop-color:var(--${r.b})"/></linearGradient>
+        <path d="M${a.x} ${a.y} Q${cx} ${cy} ${b.x} ${b.y}" fill="none" stroke="url(#lazo${k})" stroke-width="${g}" stroke-linecap="round" opacity=".85"/>`,
+      nota: `<text class="n halo" x="${tx}" y="${ty}" text-anchor="middle">${mmss(r.segundos)}</text><text class="t halo" x="${tx}" y="${ty + 19}" text-anchor="middle">${num(r.veces)} veces</text>` }
+  }
+  const E = todos.toReversed().map(lazo)   // los más gruesos, encima
+  pagina('simultanea', `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">${E.map(e => e.linea).join('')}
+    ${C.map(c => { const y = P[c].y < H / 2 ? P[c].y - P[c].r - 14 : P[c].y + P[c].r + 26
+      return `<circle cx="${P[c].x}" cy="${P[c].y}" r="${P[c].r}" fill="var(--${c})" stroke="var(--papel)" stroke-width="4"/><text class="n halo" x="${P[c].x}" y="${y}" text-anchor="middle">${c}</text>` }).join('')}
+    ${E.map(e => e.nota).join('')}</svg>`)
+}
+
+// --- Menciones ---------------------------------------------------------------------------------------------------------
+{
+  const v = tipos => (f, c) => suma(total(DATOS.menciones).filter(r => r.hablante === f && r.a === c && tipos.includes(r.tipo)).map(r => r.menciones))
+  const colectivos = C.map(c => `${c}, ${num(busca(DATOS.menciones, { bloque: 'Total', hablante: c, tipo: 'colectivo' }).menciones ?? 0)}`).join('; ')
+  const m = (tit, tipos, columnas, filas) => `<div><h2>${tit}</h2>${matriz(v(tipos), { filas, columnas })}</div>`
+  pagina('menciones', `<div class="fila">${m('Por su nombre', ['persona'], 'A quién nombra', 'Quien nombra')}${m('Por su partido o gobierno', ['partido', 'gobierno'], 'De quién es el partido que nombra')}</div>
+    <p class="lapiz" style="margin:var(--s6) 0 0">Menciones a colectivos como «la derecha», «la izquierda» o «los socios», que no se reparten entre candidatos: ${colectivos}.</p>`)
+}
+
+// --- Termómetro --------------------------------------------------------------------------------------------------------
+{
+  const porMin = {}
+  DATOS.termometro.minutos.forEach(r => porMin[r.minuto] = (porMin[r.minuto] ?? 0) + r.cambios)
+  const B = DATOS.termometro.bloques, fin = Math.max(...Object.keys(porMin).map(Number)) + 1, max = Math.max(...Object.values(porMin))
+  const H = 548, m = 40, techo = 62, base = 520, x = k => m + k / fin * (W - m), y = v => base - v / max * (base - techo - 56)
+  // los tres minutos con más cambios, separados al menos 8 minutos entre sí: su barra va en negro y lleva la nota justo encima
+  const picos = Object.entries(porMin).sort((a, b) => b[1] - a[1]).reduce((ps, p) => ps.length < 3 && ps.every(q => Math.abs(q[0] - p[0]) >= 8) ? [...ps, p] : ps, [])
+    .map(([k, v]) => ({ k, v, px: Math.min(W - 100, Math.max(m + 100, x(+k + .5))) }))
+  pagina('termometro', `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" style="overflow:visible">
+    ${bloques(B.map((b, k) => ({ nombre: b.bloque, x0: x(b.minuto), x1: x(B[k + 1]?.minuto ?? fin) })), techo, base)}
+    ${[Math.round(max / 2), max].map(v => `<line x1="${m}" x2="${W}" y1="${y(v)}" y2="${y(v)}" stroke="var(--raya)"/><text x="${m - 8}" y="${y(v) + 4}" text-anchor="end">${v}</text>`).join('')}
+    ${Object.entries(porMin).map(([k, v]) => `<rect x="${x(+k) + 1}" y="${y(v)}" width="${Math.max(2, (W - m) / fin - 2)}" height="${y(0) - y(v)}" fill="var(--${picos.some(p => p.k === k) ? 'tinta' : 'lapiz'})" ${picos.some(p => p.k === k) ? '' : 'opacity=".45"'}/>`).join('')}
+
+    <line x1="${m}" x2="${W}" y1="${y(0)}" y2="${y(0)}" stroke="var(--tinta)"/>
+    ${picos.map(p => `<text class="n halo" x="${p.px}" y="${y(p.v) - 28}" text-anchor="middle">Minuto ${p.k} | ${p.v} cambios</text>
+      <text class="pico" x="${p.px}" y="${y(p.v) - 10}" text-anchor="middle">${PICOS[p.k] ?? 'TODO tema'}</text>`).join('')}
+    ${Array.from({ length: Math.floor(fin / 10) + 1 }, (_, k) => `<text x="${x(k * 10)}" y="${base + 20}" text-anchor="middle">${k * 10} min</text>`).join('')}</svg>`)
+}
+
+// --- Moderación --------------------------------------------------------------------------------------------------------
+{
+  const M = DATOS.moderacion, mod = busca(M.moderacion, { bloque: 'Total' })
+  const v = (tabla, clave) => c => busca(tabla, { bloque: 'Total', [clave]: c }).veces ?? 0
+  const da = v(M.da_paso, 'hablante'), sin = v(M.sin_paso, 'hablante'), R = 76, L = 2 * Math.PI * R
+  // un anillo por candidato: todas las veces que toma la palabra; la parte intensa, las que se la da la moderadora
+  pagina('moderacion', `<div class="multiples moderacion" style="grid-template-columns:repeat(${C.length},1fr);align-items:start">${C.map(c => {
+      const d = da(c), s = sin(c), t = Math.max(1, d + s)
+      return `<div><h2>${nombre(c)}</h2><svg class="anillo" viewBox="0 0 200 200" width="228"><circle cx="100" cy="100" r="${R}" fill="none" stroke="var(--${c})" stroke-opacity=".2" stroke-width="28"/>
+        <circle cx="100" cy="100" r="${R}" fill="none" stroke="var(--${c})" stroke-width="28" stroke-dasharray="${d / t * L} ${L}" transform="rotate(-90 100 100)"/>
+        <text class="n" x="100" y="103" text-anchor="middle" style="font-size:var(--t1)">${num(d / t * 100)} %</text><text x="100" y="124" text-anchor="middle">con paso</text></svg>
+        <p class="tras">Le da paso<b>${num(d)}</b></p><p class="tras">Entra sin paso<b>${num(s)}</b></p></div>` }).join('')}</div>
+    <div class="cifras"><h2>La moderadora</h2><span><b>${mmss(mod.segundos ?? 0)}</b>de palabra</span><span><b>${num(mod.turnos ?? 0)}</b>intervenciones</span></div>`)
+}
+
+// --- Léxico: un mosaico por candidato; cada binomio ocupa un área proporcional a las veces que lo dice --------------------
+{
+  const L = DATOS.lexico.distintivos, max = Math.max(...L.map(r => r.n)), ancho = (W - 32) / 2
+  pagina('lexico', `<div class="multiples" style="grid-template-columns:1fr 1fr">${C.map(c => `<div><h2>${nombre(c)}</h2><div class="mosaico">
+    ${mosaico(L.filter(r => r.hablante === c).map(r => ({ ...r, v: r.n })), ancho, 212).map(p =>
+      `<div${p.h < 60 ? ' class="bajo"' : ''} style="left:${p.x}px;top:${p.y}px;width:${p.w}px;height:${p.h}px;--c:var(--${c});--k:${Math.ceil(p.n / max * 5) * 14}%${p.w < 72 ? ';padding-inline:3px;font-size:10px;hyphens:manual;overflow-wrap:normal' : ''}"><span><b>${num(p.n)}</b> ${p.n === 1 ? 'vez' : 'veces'}</span> ${p.binomio}</div>`).join('')}</div>
+    <p class="solo"><span class="lapiz">Solo ${c === 'Colau' ? 'ella' : 'él'}:</span> ${(DATOS.lexico.exclusivas ?? []).filter(r => r.hablante === c).map(r => `${r.palabra} <b>${num(r.n)}</b>`).join(' · ') || '—'}</p></div>`).join('')}</div>`)
+}
+
+// --- Minuto final ------------------------------------------------------------------------------------------------------
+// Cierres con la puntuación repasada por el autor; las palabras son las de DATOS.final
+const PUNTUADO = { Sánchez: '… el próximo domingo hay que llenar las urnas de voto al Partido Socialista. Así que ni un paso atrás, todo al rojo, hay que votar. Por un futuro mejor, vota Partido Socialista.' }
+pagina('final', `<table class="tabla"><tr><th></th><th>Duración</th><th>Palabras</th><th>Palabras por minuto</th><th>Cómo cierra</th></tr>${C.map(c => {
+  const r = busca(DATOS.final, { hablante: c })
+  return `<tr><td>${nombre(c)}</td><td class="cifra">${mmss(r.segundos ?? 0)}</td><td class="cifra">${num(r.palabras ?? 0)}</td><td class="cifra">${num(r.palabras_minuto ?? 0)}</td>
+    <td>${r.cierre ? `«${PUNTUADO[c] ?? r.cierre}»` : TODO}</td></tr>`
+}).join('')}</table>`)
+
+// --- Cómo se ha hecho --------------------------------------------------------------------------------------------------
+{
+  const F = DATOS.ficha ?? {}
+  const f = (v, d = 0) => v == null || F.pendientes > 0 ? TODO : num(v, d)   // con palabras pendientes de revisión, las cifras no se dan
+  const cifra = (v, que) => `<p><b>${v}</b>${que}</p>`
+  document.body.insertAdjacentHTML('beforeend', `<section class="pagina portada ficha">
+    <div class="lamina"><h1><span>Cómo se<br>ha hecho</span></h1>
+      ${cifra(f(F.minutos), 'minutos de debate')}${cifra(f(F.palabras), 'palabras transcritas')}
+      ${cifra(`${f(F.revisadas / F.palabras * 100, 1)} %`, 'de las palabras, escuchadas una a una')}
+      ${cifra(`${f(F.muestra_erroneas / F.muestra * 100, F.muestra_erroneas ? 1 : 0)} %`, 'de error en la comprobación a ciegas')}
+      <p class="firma">Santiago García<br><a href="https://www.linkedin.com/in/santigper">linkedin.com/in/santigper</a><br><a class="pantalla" href="informe-debate-26N.pdf">Informe en PDF</a></p></div>
+    <div class="texto">
+    <p><b>Material.</b> La emisión de Canal 24 Horas de RTVE, grabada en directo y transcrita con Whisper, que anota el segundo en que se dice cada palabra.</p>
+    <p><b>Quién habla.</b> Cada palabra se atribuye con tres pistas. La voz: un programa separa las voces y las reconoce a partir de un fragmento de cada candidato. El texto: dos lecturas automáticas de la transcripción. Y la hoja en la que se apuntaron los turnos durante el debate. Si la voz y el texto coinciden, la hoja no dice otra cosa y la frase dura al menos dos segundos, la palabra se da por buena. El resto se escucharon manualmente.</p>
+    <p><b>Comprobaciones.</b> El método se probó antes con el cara a cara del 19-N: de 1.235 palabras dadas por buenas, ninguna estaba mal. Después de este debate se escucharon a ciegas ${f(F.muestra)} palabras elegidas al azar entre las aceptadas${F.muestra_erroneas === 0 ? ' y todas estaban bien atribuidas' : `: ${f(F.muestra_erroneas)} estaban mal atribuidas`}.</p>
+    <p><b>Tiempo de palabra.</b> Es el tiempo en que suena la voz de cada candidato. Cuando dos hablan a la vez durante un segundo o más, ese tiempo cuenta para ambos y se indica aparte.</p>
+    <p><b>Turnos e interrupciones.</b> Un turno es lo que dice un candidato hasta que habla otro. Los de una o dos palabras no se cuentan, porque la transcripción apenas los recoge. Hay interrupción cuando alguien toma la palabra y el anterior no había acabado la frase o seguía hablando. ${DATOS.interrupciones.metodo === 'regla' ? 'Solo se cuentan las que detecta una regla automática, así que la cifra es un mínimo.' : `Una regla automática detecta las más claras; los otros ${num(DATOS.interrupciones.por_oir.length)} cambios de palabra se escucharon manualmente, uno a uno.`}</p>
+    <p><b>Menciones.</b> Son las veces que un candidato nombra a un rival, por su nombre o apellido, o a su partido. «El Gobierno» cuenta como mención a Sánchez solo en boca de Feijóo y de Abascal. «Usted» no cuenta. Sí cuentan los apellidos que la transcripción escribe mal, como «señor Fijo» o «señora Bascal».</p>
+    <p><b>Moderadora.</b> Da paso a un candidato cuando este habla justo después de ella. Si habla después de otro candidato, entra sin paso.</p>
+    <p><b>Las palabras.</b> Son expresiones de dos palabras con contenido político, como «fondos buitre» o «prioridad nacional». De cada candidato aparecen las que más lo distinguen de los otros tres y que dijo al menos tres veces. Debajo van las palabras que solo dijo ese candidato, al menos cuatro veces.</p>
+    <p><b>Inteligencia artificial.</b> La transcripción, el reconocimiento de las voces y las lecturas del texto son automáticos. El método, la escucha de lo dudoso y las conclusiones, no.</p>
+    <p><b>Límites.</b> Todo lo ha revisado una sola persona. La transcripción automática falla con los nombres propios y cuando hablan varios a la vez. Los tiempos no son más precisos que el segundo.</p>
+    </div></section>`)
+}
+</script>
+</body>
+</html>
