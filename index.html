@@ -2,6 +2,10 @@
 <html lang="es">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+// en pantallas táctiles el navegador encoge la página entera, como un PDF; el zoom por CSS descoloca el texto en Safari
+if (matchMedia('(pointer: coarse)').matches) { document.querySelector('meta[name=viewport]').content = 'width=1472'; document.documentElement.classList.add('tactil') }
+</script>
 <title>Debate a cuatro 26N, un análisis de Santiago García</title>
 <meta name="description" content="Cómo debatieron Sánchez, Feijóo, Abascal y Colau el 26 de noviembre, medido sobre la transcripción. Los cuatro hablaron casi lo mismo: solo 1:25 separa a Colau, la que más (28:21), de Feijóo, el que menos (26:55).">
 <meta property="og:type" content="article">
@@ -51,6 +55,8 @@
   .aviso { display: none; margin: 0; padding: var(--s3) var(--s4); background: var(--papel); color: var(--lapiz); font-size: var(--t4); }
   .aviso a, .pantalla a { color: var(--tinta); }
   @media screen and (max-width: 900px) { .aviso { display: block; } }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  .tactil .aviso { display: block; font-size: 52px; padding: 32px 48px; }
   /* en pantalla, cada página se escala entera al ancho de la ventana; impresa, a su tamaño */
   @media screen { .pagina { zoom: var(--zoom, 1); } }
   .pieza, .titular { display: flex; align-items: flex-end; min-height: 100px; padding-bottom: var(--s3); }
